@@ -4,6 +4,16 @@ An experimental Magisk module that makes Windows Subsystem for Android (WSA) rep
 
 > **Note:** This changes only the device information apps read. It does not install Googlebook OS.
 
+## Screenshot
+
+<p align="center">
+  <img src="play-store-googlebook.jpg" width="360" alt="Play Store listing Dell XPS Googlebook as a desktop device" />
+</p>
+
+<p align="center">
+  <i>Google Play lists <b>Dell XPS Googlebook</b> as a <b>Desktop</b> device.</i>
+</p>
+
 ## Requirements
 - WSA rooted with Magisk
 
