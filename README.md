@@ -7,12 +7,11 @@ An experimental Magisk module that makes Windows Subsystem for Android (WSA) rep
 ## Screenshot
 
 <p align="center">
-  <img src="play-store-googlebook.jpg" width="360" alt="Play Store listing Dell XPS Googlebook as a desktop device" />
+  <img width="300" alt="Play Store listing Dell XPS Googlebook as a desktop device" src="https://github.com/user-attachments/assets/02cb9dd2-6ca2-4fe8-b09b-36c92f32a807" />
 </p>
 
 <p align="center">
-  <img width="610" height="1356" alt="WhatsApp Image 2026-12-28 at 6 53 25 PM" src="https://github.com/user-attachments/assets/02cb9dd2-6ca2-4fe8-b09b-36c92f32a807" />
-
+  <i>Google Play lists <b>Dell XPS Googlebook</b> as a <b>Desktop</b> device.</i>
 </p>
 
 ## Requirements
