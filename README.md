@@ -7,7 +7,8 @@ An experimental Magisk module that makes Windows Subsystem for Android (WSA) rep
 ## Screenshot
 
 <p align="center">
-  <img src="play-store-googlebook.jpg" width="360" alt="Play Store listing Dell XPS Googlebook as a desktop device" />
+  ![Uploading WhatsApp Image 2026-12-28 at 6.53.25 PM.jpeg…]()
+
 </p>
 
 <p align="center">
